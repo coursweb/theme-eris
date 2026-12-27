@@ -1,6 +1,6 @@
 # Site settings
 title: Documentation Thème Eris
 theme: jekyll-theme-cayman
-url: "https://cours-web.ch/theme-eris/"
+url: "https://cours-web.ch/"
 
 # include: ["_pages"]
